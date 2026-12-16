@@ -35,6 +35,8 @@ services:
       - ./homeserver.entrypoint.sh:/entrypoint.sh
     env_file:
       - ./.env
+    environment:
+      TEST_PUBKY_CONNECTION_STRING: "postgres://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/postgres"
     entrypoint: [ "/bin/sh", "-c", "/entrypoint.sh" ]
     networks:
       pubky:

@@ -167,7 +167,7 @@ services:
         PUBKY_RUNTIME_TESTNET: ${PUBKY_RUNTIME_TESTNET:-true}
         PUBKY_RUNTIME_PKARR_RELAYS: ${PUBKY_RUNTIME_PKARR_RELAYS:-["https://pkarr.pubky.app","https://pkarr.pubky.org"]}
         PUBKY_RUNTIME_DEFAULT_HTTP_RELAY: ${PUBKY_RUNTIME_DEFAULT_HTTP_RELAY:-http://localhost:15412/inbox/}
-        PUBKY_RUNTIME_EXCHANGE_RATE_API: ${PUBKY_RUNTIME_EXCHANGE_RATE_API:-https://api1.blocktank.to/api/fx/rates/btc}
+        PUBKY_RUNTIME_EXCHANGE_RATE_API: ${PUBKY_RUNTIME_EXCHANGE_RATE_API:-https://rates.bitkit.to/api/fx/rates/btc}
         PUBKY_RUNTIME_HOMEGATE_URL: ${PUBKY_RUNTIME_HOMEGATE_URL:-http://localhost:6300}
         PUBKY_RUNTIME_SHOP_URL: ${PUBKY_RUNTIME_SHOP_URL:-https://staging.pubky.app/shop-embed/marketplace}
         PUBKY_RUNTIME_MODERATION_ID: ${PUBKY_RUNTIME_MODERATION_ID:-}
